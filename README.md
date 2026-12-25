@@ -11,7 +11,7 @@ Komentár obsahuje **21 jednotiek** (§ 1 – § 15 vrátane § 12a a § 13a a p
 - **Splnomocňovacie ustanovenia:** § 17 ods. 6 a § 18 ods. 11 zákona č. 657/2004 Z. z. o tepelnej energetike v znení neskorších predpisov
 - **Komentár k splnomocňujúcemu zákonu:** [Komentar-SK-TE-657-2004](https://github.com/LexaurinTheDog/Komentar-SK-TE-657-2004)
 - **Účinnosť:** 1. januára 2023 (§ 15)
-- **Zmeny podľa Slov-Lexu:** predpis č. 337/2024 Z. z. (účinnosť od 15. 12. 2024) a predpis č. 119/2026 Z. z. (účinnosť od 11. 6. 2026)
+- **Zmeny podľa Slov-Lexu:** vyhláška č. 337/2024 Z. z. (účinnosť od 15. 12. 2024) a nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 1/2026 zo 6. mája 2026 vo veci vyslovenia nesúladu ustanovenia § 7 ods. 5 a § 8 ods. 4 a 5 vyhlášky, vyhlásený pod č. 119/2026 Z. z. (znenie od 11. 6. 2026 tieto odseky neobsahuje)
 - **Konsolidované znenie účinné od:** 11. 6. 2026 (verzia 20260611; podľa Slov-Lexu účinné aj ku dňu spracovania 25. 12. 2026)
 - **Zdroj znenia:** [Slov-Lex – verzia 20260611](https://static.slov-lex.sk/static/SK/ZZ/2022/503/20260611.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2022/503/ZZ_2022_503_20260611.pdf)
 - **Budúce znenia:** Slov-Lex ku dňu stiahnutia neeviduje žiadne budúce znenie.

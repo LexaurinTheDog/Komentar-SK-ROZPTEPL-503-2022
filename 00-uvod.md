@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vykladá vyhlášku č. 503/2022 Z. z. v znení **účinnom od 11. 6. 2026** (verzia Slov-Lexu 20260611), ktoré bolo podľa portálu Slov-Lex účinné aj ku dňu spracovania (25. 12. 2026). Portál eviduje okrem vyhláseného znenia tri časové znenia – pôvodné (účinné od 1. 1. 2023 do 14. 12. 2024), znenie po zmene predpisom č. 337/2024 Z. z. (účinné od 15. 12. 2024 do 10. 6. 2026) a znenie po zmene predpisom č. 119/2026 Z. z. (účinné od 11. 6. 2026). Budúce znenie ku dňu stiahnutia neeviduje.
+Komentár vykladá vyhlášku č. 503/2022 Z. z. v znení **účinnom od 11. 6. 2026** (verzia Slov-Lexu 20260611), ktoré bolo podľa portálu Slov-Lex účinné aj ku dňu spracovania (25. 12. 2026). Portál eviduje okrem vyhláseného znenia tri časové znenia – pôvodné (účinné od 1. 1. 2023 do 14. 12. 2024), znenie po zmene predpisom č. 337/2024 Z. z. (účinné od 15. 12. 2024 do 10. 6. 2026) a znenie účinné od 11. 6. 2026, ktoré Slov-Lex spája s nálezom Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 1/2026 zo 6. mája 2026 vo veci vyslovenia nesúladu ustanovenia § 7 ods. 5 a § 8 ods. 4 a 5 vyhlášky (vyhláseného pod č. 119/2026 Z. z.); v tomto znení sa § 7 ods. 5 a § 8 ods. 4 a 5 už nenachádzajú. Budúce znenie ku dňu stiahnutia neeviduje.
 
 Zdroj: [Slov-Lex – verzia 20260611](https://static.slov-lex.sk/static/SK/ZZ/2022/503/20260611.html), [PDF verzia](https://static.slov-lex.sk/static/pdf/SK/ZZ/2022/503/ZZ_2022_503_20260611.pdf).
 
@@ -15,7 +15,7 @@ Komentár obsahuje 21 jednotiek (§ 1 – § 15 vrátane § 12a a § 13a a príl
 - **Číslo a názov:** 503/2022 Z. z., vyhláška Ministerstva hospodárstva Slovenskej republiky, ktorou sa ustanovuje teplota teplej vody na odbernom mieste a pravidlá rozpočítavania nákladov na množstvo tepla dodaného v teplej vode, nákladov na množstvo dodaného tepla na vykurovanie, nákladov na množstvo dodaného tepla alebo množstva tepla vyrobeného v decentralizovanom zdroji tepla a ekonomicky oprávnených nákladov na teplo vyrobené v decentralizovanom zdroji tepla
 - **Vydaná:** 19. decembra 2022
 - **Účinnosť:** 1. januára 2023 (§ 15); prvé rozpočítanie podľa vyhlášky v roku 2024 (§ 13 ods. 1)
-- **Zmeny:** predpis č. 337/2024 Z. z., predpis č. 119/2026 Z. z.
+- **Zmeny:** vyhláška č. 337/2024 Z. z.; nález Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 1/2026 (č. 119/2026 Z. z.) týkajúci sa § 7 ods. 5 a § 8 ods. 4 a 5
 - **Konsolidované znenie účinné od:** 11. 6. 2026
 - **Zrušený predpis:** vyhláška Ministerstva hospodárstva Slovenskej republiky č. 240/2016 Z. z., ktorou sa ustanovuje teplota teplej úžitkovej vody na odbernom mieste, pravidlá rozpočítavania množstva tepla dodaného v teplej úžitkovej vode a rozpočítavania množstva tepla v znení vyhlášky č. 168/2021 Z. z. (§ 14)
 
@@ -42,7 +42,7 @@ Prílohy obsahujú koeficienty nepriaznivej polohy miestnosti (príloha č. 1), 
 
 Prierezovo sa vo vyhláške opakujú štyri nástroje: (1) rozdelenie nákladov na základnú a spotrebnú zložku, (2) náhradná spotreba odstupňovaná podľa toho, či ide o poruchu, alebo o neumožnenie merania či zásah do meradla, (3) prerozdelenie pri zmene konečného spotrebiteľa podľa prílohy č. 2 a (4) dispozitívne rozhodnutia vlastníkov bytov a nebytových priestorov (pomer zložiek, upravená plocha, neuplatnenie osobitného rozpočítania spoločných priestorov, rozšírenie ekonomicky oprávnených nákladov).
 
-Na čitateľa čakajú dve zvláštnosti konsolidovaného znenia: v § 7 chýba odsek 5 a v § 8 odseky 4 a 5, pričom číslovanie ďalších odsekov zostalo zachované. Na § 8 ods. 4 pritom stále odkazuje prechodné ustanovenie § 13a a na „odseky 4 až 6“ § 8 ods. 13; na prílohu č. 3 v platnom texte žiadny paragraf výslovne neodkazuje. Komentár na tieto miesta upozorňuje pri príslušných jednotkách.
+Na čitateľa čakajú dve zvláštnosti konsolidovaného znenia: v § 7 chýba odsek 5 a v § 8 odseky 4 a 5, pričom číslovanie ďalších odsekov zostalo zachované. Podľa údajov Slov-Lexu ide o dôsledok nálezu Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 1/2026 zo 6. mája 2026 vo veci vyslovenia nesúladu ustanovenia § 7 ods. 5 a § 8 ods. 4 a 5 vyhlášky (vyhlásený pod č. 119/2026 Z. z.); obsah zrušeného textu ani odôvodnenie nálezu komentár nevykladá. Na § 8 ods. 4 pritom stále odkazuje prechodné ustanovenie § 13a a na „odseky 4 až 6“ § 8 ods. 13; na prílohu č. 3 v platnom texte žiadny paragraf výslovne neodkazuje. Komentár na tieto miesta upozorňuje pri príslušných jednotkách.
 
 ## Členenie komentára
 

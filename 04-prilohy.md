@@ -63,7 +63,7 @@ Príloha č. 3 obsahuje koeficienty pre byty a nebytové priestory odpojené od 
 
 Koeficienty vyjadrujú mieru, v akej odpojený priestor naďalej pasívne profituje z vykurovania budovy – priestor obklopený vykurovanými bytmi a prechádzajúcimi rozvodmi (1,0) profituje plne, podkrovná nadstavba (0,2) len minimálne. Systematicky súvisia s úpravou podielu odpojených bytov na nákladoch, najmä s § 5 ods. 2 (byty s individuálnym vykurovaním, cez ktoré prechádzajú spoločné rozvody) a s pojmom upravenej podlahovej plochy podľa § 2 písm. h).
 
-Výkladovo je podstatné, že v komentovanom konsolidovanom znení žiadny paragraf na prílohu č. 3 výslovne neodkazuje; v § 8 chýbajú odseky 4 a 5 a prechodné ustanovenie § 13a sa viaže práve na § 8 ods. 4. Spôsob použitia koeficientov preto z platného textu jednoznačne nevyplýva a pri ich uplatnení treba postupovať opatrne, s oporou v rozhodnutí vlastníkov bytov a nebytových priestorov o upravenej podlahovej ploche a v znení vyhlášky účinnom pre príslušné zúčtovacie obdobie.
+Výkladovo je podstatné, že v komentovanom konsolidovanom znení žiadny paragraf na prílohu č. 3 výslovne neodkazuje; v § 8 chýbajú odseky 4 a 5 (podľa Slov-Lexu v dôsledku nálezu Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 1/2026, vyhláseného pod č. 119/2026 Z. z.) a prechodné ustanovenie § 13a sa viaže práve na § 8 ods. 4. Spôsob použitia koeficientov preto z platného textu jednoznačne nevyplýva a pri ich uplatnení treba postupovať opatrne, s oporou v rozhodnutí vlastníkov bytov a nebytových priestorov o upravenej podlahovej ploche a v znení vyhlášky účinnom pre príslušné zúčtovacie obdobie.
 
 ### Príloha č. 4 k vyhláške č. 503/2022 Z. z.
 
