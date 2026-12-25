@@ -268,7 +268,7 @@ Odsek 3 dočasne, do 31. júla 2024, upustil od požiadavky písomného odôvodn
 
 > Rozpočítanie množstva dodaného tepla podľa § 8 ods. 4 sa uskutoční prvýkrát v roku 2025.
 
-Paragraf 13a je prechodným ustanovením k úpravám účinným od 15. decembra 2024 a určuje, že rozpočítanie podľa § 8 ods. 4 sa prvý raz uskutoční v roku 2025. V komentovanom konsolidovanom znení sa však § 8 ods. 4 nenachádza (podľa Slov-Lexu v dôsledku nálezu Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 1/2026, vyhláseného pod č. 119/2026 Z. z.; pozri komentár k § 8), takže prechodné ustanovenie v súčasnosti nemá na čo nadväzovať a jeho význam je historický – vzťahuje sa na obdobie, keď bol tento odsek súčasťou textu. Pri spätnom preskúmaní rozpočítaní za skoršie roky treba použiť znenie vyhlášky účinné v príslušnom čase.
+Paragraf 13a je prechodným ustanovením k úpravám účinným od 15. decembra 2024 a určuje, že rozpočítanie podľa § 8 ods. 4 sa prvý raz uskutoční v roku 2025. V komentovanom konsolidovanom znení sa však § 8 ods. 4 nenachádza (podľa Slov-Lexu v dôsledku nálezu Ústavného súdu Slovenskej republiky – bližšie pozri úvod a komentár k § 8), takže prechodné ustanovenie v súčasnosti nemá na čo nadväzovať a jeho význam je historický – vzťahuje sa na obdobie, keď bol tento odsek súčasťou textu. Pri spätnom preskúmaní rozpočítaní za skoršie roky treba použiť znenie vyhlášky účinné v príslušnom čase.
 
 ### § 14 — Zrušovacie ustanovenie
 
